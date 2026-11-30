@@ -1,0 +1,155 @@
+
+/* ESTILOS GENERALES */
+
+body {
+    margin: 0;
+    background-color: #fff8e9;
+    font-family: Arial;
+}
+
+.sitio {
+    width: 90%;
+    margin: auto;
+}
+
+
+/* TITULO */
+
+header {
+    background-color: #174832;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #e6c56c;
+}
+
+
+/* MENU */
+
+nav {
+    background-color: #a52d3d;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* CONTENIDO Y REDES */
+
+.estructura {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    min-height: 400px;
+}
+
+main h2 {
+    color: #a52d3d;
+}
+
+aside {
+    background-color: #e8ddc3;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+aside h3 {
+    color: #174832;
+}
+
+aside a{
+    margin: 5px;
+
+}
+
+
+/* TARJETAS */
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+}
+
+.cartilla {
+    width: 250px;
+    border: 1px solid #c9ad69;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff8e9;
+}
+
+.cartilla img {
+    width: 100%;
+    height: 150px;
+}
+
+
+/* CARRUSEL */
+
+.carousel {
+    width: 650px;
+    margin: auto;
+}
+
+.carousel img {
+    height: 350px;
+}
+
+
+/* GALERIA */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 150px;
+}
+
+
+/* PAGINA LIBRE */
+
+.tradicion {
+    background-color: #e8ddc3;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.tradicion h3 {
+    color: #174832;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #174832;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
