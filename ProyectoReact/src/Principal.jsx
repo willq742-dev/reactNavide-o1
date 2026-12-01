@@ -134,8 +134,8 @@ export default function Principal() {
 
             {/* TITULO */}
             <header>
-                <h1>Navidad en familia 🎄</h1>
-                <p>Una época para compartir y disfrutar</p>
+                <h1>Navidad en familia</h1>
+                <p>Una epoca para compartir y disfrutar</p>
             </header>
 
 
@@ -144,9 +144,9 @@ export default function Principal() {
                 <ul>
                     <li><Link to="/">Inicio</Link></li>
                     <li><Link to="/carrusel">Carrusel</Link></li>
-                    <li><Link to="/galeria">Galería</Link></li>
+                    <li><Link to="/galeria">Galeria</Link></li>
                     <li><Link to="/interactivo">Interactivo</Link></li>
-                    <li><Link to="/libre">Libre</Link></li>
+                    <li><Link to="/libre">Tradiciones</Link></li>
                 </ul>
             </nav>
 
