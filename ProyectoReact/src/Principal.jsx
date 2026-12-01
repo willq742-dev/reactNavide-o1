@@ -5,7 +5,7 @@ import { Link, Routes, Route } from "react-router";
 function Cartilla(props) {
     return (
         <div className="cartilla">
-            <img src="./public/santa.jpg" alt={props.titulo} />
+            <img src="/santa.jpg" alt={props.titulo} />
             <h3>{props.titulo}</h3>
             <p>{props.descripcion}</p>
         </div>
@@ -36,15 +36,15 @@ function Carrusel() {
                 <div className="carousel-inner">
 
                     <div className="carousel-item active">
-                        <img src="./public/te-decimos-que-debe-llevar_0_20_958_596.jpg" className="d-block w-100" alt="Navidad" />
+                        <img src="/te-decimos-que-debe-llevar_0_20_958_596.jpg" className="d-block w-100" alt="Navidad" />
                     </div>
 
                     <div className="carousel-item">
-                        <img src="./public/santa.jpg" className="d-block w-100" alt="Navidad" />
+                        <img src="/santa.jpg" className="d-block w-100" alt="Navidad" />
                     </div>
 
                     <div className="carousel-item">
-                        <img src="./public/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" className="d-block w-100" alt="Navidad" />
+                        <img src="/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" className="d-block w-100" alt="Navidad" />
                     </div>
 
                 </div>
@@ -77,12 +77,12 @@ function Galeria() {
         <div>
             <h2>Galería </h2>
             <div className="galeria">
-                <img src="./public/cena.jpg" alt="Navidad" />
-                <img src="./public/regalos.jpg" alt="Navidad" />
-                <img src="./public/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" alt="Navidad" />
-                <img src="./public/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" alt="Navidad" />
-                <img src="./public/santa.jpg" alt="Navidad" />
-                <img src="./public/te-decimos-que-debe-llevar_0_20_958_596.jpg" alt="Navidad" />
+                <img src="/cena.jpg" alt="Navidad" />
+                <img src="/regalos.jpg" alt="Navidad" />
+                <img src="/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" alt="Navidad" />
+                <img src="/salon-de-la-casa-de-navidad-de-el-mueble-para-el-resumen_41f1c653_241125123511_900x900.webp" alt="Navidad" />
+                <img src="/santa.jpg" alt="Navidad" />
+                <img src="/te-decimos-que-debe-llevar_0_20_958_596.jpg" alt="Navidad" />
             </div>
         </div>
     );
